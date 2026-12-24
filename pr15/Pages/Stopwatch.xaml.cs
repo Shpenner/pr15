@@ -79,8 +79,8 @@ namespace pr15.Pages
 
             ShowInterval.Items.Add(new
             {
-                FirstTime = TimeSpan.FromSeconds(LastSeconds*60),
-                SecondTime = TimeSpan.FromSeconds(full_second*60)
+                FirstTime = TimeSpan.FromSeconds((full_second * 60)-(LastSeconds * 60)),
+                SecondTime = TimeSpan.FromSeconds(full_second * 60)
             });
 
             LastSeconds = full_second;
