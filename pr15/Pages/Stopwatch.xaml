@@ -4,11 +4,24 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:pr15.Pages"
-      mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
+      mc:Ignorable="d"
+      d:DesignHeight="410" d:DesignWidth="782"
       Title="Stopwatch">
 
-    <Grid>
-        
+    <Grid Background="Gray">
+        <Label x:Name="time" Content="00:00:00" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="299, 95, 299, 242.6" Foreground="White" FontSize="48"/>
+        <Button x:Name="start" Click="StartStopwatch" Content="Начать" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="280, 312, 402.4, 72.6" Width="100" Height="25" Background="White" Foreground="Gray"/>
+        <Button Content="Интервал" Click="Interval"  HorizontalAlignment="Center" VerticalAlignment="Center" Margin="410, 312, 272, 72.6" Width="100" Height="25" Background="White" Foreground="Gray"/>
+        <ListView x:Name="ShowInterval" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="190,172,190,113">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Часы" />
+                    <GridViewColumn Header="Минуты"/>
+                    <GridViewColumn Header="Секунды"/>
+                </GridView>
+            </ListView.View>
+            
+        </ListView>
     </Grid>
+
 </Page>
