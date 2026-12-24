@@ -76,7 +76,12 @@ namespace pr15.Pages
 
         private void Interval(object sender, RoutedEventArgs e)
         {
-            
+            ShowInterval.Items.Add(TimeSpan.FromSeconds(full_second));
+
+        }
+
+        private void ShowInterval_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
 
         }
     }

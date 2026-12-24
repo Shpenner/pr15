@@ -12,12 +12,12 @@
         <Label x:Name="time" Content="00:00:00" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="299, 95, 299, 242.6" Foreground="White" FontSize="48"/>
         <Button x:Name="start" Click="StartStopwatch" Content="Начать" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="280, 312, 402.4, 72.6" Width="100" Height="25" Background="White" Foreground="Gray"/>
         <Button Content="Интервал" Click="Interval"  HorizontalAlignment="Center" VerticalAlignment="Center" Margin="410, 312, 272, 72.6" Width="100" Height="25" Background="White" Foreground="Gray"/>
-        <ListView x:Name="ShowInterval" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="190,172,190,113">
+        <ListView x:Name="ShowInterval" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="308,172,308,113" SelectionChanged="ShowInterval_SelectionChanged">
             <ListView.View>
                 <GridView>
-                    <GridViewColumn Header="Часы" />
-                    <GridViewColumn Header="Минуты"/>
-                    <GridViewColumn Header="Секунды"/>
+                    <GridViewColumn Header="Часы" DisplayMemberBinding="{Binding Hours}"/>
+                    <GridViewColumn Header="Минуты" DisplayMemberBinding="{Binding Minutes}"/>
+                    <GridViewColumn Header="Секунды" DisplayMemberBinding="{Binding Seconds}"/>
                 </GridView>
             </ListView.View>
             
