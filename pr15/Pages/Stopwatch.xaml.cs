@@ -73,10 +73,17 @@ namespace pr15.Pages
                 start.Content = "Начать"; // меняем надпись на кнопке
             }
         }
-
+        double LastSeconds;
         private void Interval(object sender, RoutedEventArgs e)
         {
-            ShowInterval.Items.Add(TimeSpan.FromSeconds(full_second));
+
+            ShowInterval.Items.Add(new
+            {
+                FirstTime = TimeSpan.FromSeconds(LastSeconds),
+                SecondTime = TimeSpan.FromSeconds(full_second)
+            });
+
+            LastSeconds = full_second;
 
         }
 

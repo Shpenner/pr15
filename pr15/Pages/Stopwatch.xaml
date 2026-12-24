@@ -15,9 +15,8 @@
         <ListView x:Name="ShowInterval" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="308,172,308,113" SelectionChanged="ShowInterval_SelectionChanged">
             <ListView.View>
                 <GridView>
-                    <GridViewColumn Header="Часы" DisplayMemberBinding="{Binding Hours}"/>
-                    <GridViewColumn Header="Минуты" DisplayMemberBinding="{Binding Minutes}"/>
-                    <GridViewColumn Header="Секунды" DisplayMemberBinding="{Binding Seconds}"/>
+                    <GridViewColumn Header="" DisplayMemberBinding="{Binding FirstTime}"/>
+                    <GridViewColumn Header="" DisplayMemberBinding="{Binding SecondTime}"/>
                 </GridView>
             </ListView.View>
             
