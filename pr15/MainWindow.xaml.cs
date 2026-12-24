@@ -23,6 +23,20 @@ namespace pr15
         public MainWindow()
         {
             InitializeComponent();
+
+            OpenPages(pages.stopwatch);
+
+        }
+
+        public enum pages
+        {
+            stopwatch
+        }
+
+        public void OpenPages(pages _page)
+        {
+            if(_page == pages.stopwatch)
+                frame.Navigate(new Pages.Stopwatch());
         }
     }
 }
